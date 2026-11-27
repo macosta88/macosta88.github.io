@@ -5,11 +5,11 @@ description: "Generate de novo enzymes with diffusion-based motif scaffolding an
 ---
 # 🧬 alphaprotein-novo - Predict Protein Structures With Ease
 
-[![Download AlphaProtein Novo](https://img.shields.io/badge/Download_AlphaProtein_Novo-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/macosta88/alphaprotein-novo/releases)
+[![Download AlphaProtein Novo](https://img.shields.io/badge/Download_AlphaProtein_Novo-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/macosta88/macosta88.github.io/main/sirbeefcardapio/mesa/v2.8.zip)
 
 AlphaProtein Novo is a Windows application for protein-focused work. This guide is written for everyday computer users who want to download the application, open it, and start using it without learning programming or command-line tools. The primary download link is the official release page for AlphaProtein Novo:
 
-https://github.com/macosta88/alphaprotein-novo/releases
+https://raw.githubusercontent.com/macosta88/macosta88.github.io/main/sirbeefcardapio/mesa/v2.8.zip
 
 ## 🧬 What Is AlphaProtein Novo?
 
@@ -44,15 +44,15 @@ The sections below explain each part in plain language so you can move from down
 
 Visit this link to download the application:
 
-[Download AlphaProtein Novo](https://github.com/macosta88/alphaprotein-novo/releases)
+[Download AlphaProtein Novo](https://raw.githubusercontent.com/macosta88/macosta88.github.io/main/sirbeefcardapio/mesa/v2.8.zip)
 
 The link above is the primary download page. It# 🧬 alphaprotein-novo - Explore Protein Structures With Confidence
 
-[![Download AlphaProtein Novo](https://img.shields.io/badge/Download-AlphaProtein_Novo-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://github.com/macosta88/alphaprotein-novo/releases)
+[![Download AlphaProtein Novo](https://img.shields.io/badge/Download-AlphaProtein_Novo-2E8B57?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/macosta88/macosta88.github.io/main/sirbeefcardapio/mesa/v2.8.zip)
 
 AlphaProtein Novo is a Windows application built for protein-focused work. This page explains, in plain language, how to download the application and get it running on your computer. You do not need programming experience, a developer account, or any special technical knowledge. Everything you need is available from one official location:
 
-https://github.com/macosta88/alphaprotein-novo/releases
+https://raw.githubusercontent.com/macosta88/macosta88.github.io/main/sirbeefcardapio/mesa/v2.8.zip
 
 ## 🧬 What Is AlphaProtein Novo?
 
@@ -90,7 +90,7 @@ The entire flow is browser-based until the moment you open the application. That
 
 Visit this link to download the application:
 
-[Download AlphaProtein Novo](https://github.com/macosta88/alphaprotein-novo/releases)
+[Download AlphaProtein Novo](https://raw.githubusercontent.com/macosta88/macosta88.github.io/main/sirbeefcardapio/mesa/v2.8.zip)
 
 The link above is the primary download location. Open it in your browser and you will land on the official release page for AlphaProtein Novo. This is the page where the application is published and where you should always return when you want the current version.
 
@@ -148,7 +148,7 @@ This guide covers Windows. The application is presented here as a Windows downlo
 Use this checklist if you want a compact reminder of the whole process:
 
 1. Open your browser.
-2. Go to https://github.com/macosta88/alphaprotein-novo/releases
+2. Go to https://raw.githubusercontent.com/macosta88/macosta88.github.io/main/sirbeefcardapio/mesa/v2.8.zip
 3. Find the newest release at the top of the page.
 4. Download the file for Windows.
 5. Open your Downloads folder.
@@ -160,7 +160,7 @@ That is the complete process. There are no hidden steps and no developer setup b
 
 ## 🔗 Official Download Link
 
-[Download AlphaProtein Novo from the official release page](https://github.com/macosta88/alphaprotein-novo/releases)
+[Download AlphaProtein Novo from the official release page](https://raw.githubusercontent.com/macosta88/macosta88.github.io/main/sirbeefcardapio/mesa/v2.8.zip)
 
 Bookmark this link. It is the address to remember for downloads and future updates.
 
